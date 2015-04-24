@@ -1,1 +1,1 @@
-Welcome to the mapbox-studio-workshop wiki!
+##Welcome to the Wiki!
